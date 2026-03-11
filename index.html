@@ -492,7 +492,7 @@ function getMyTasks(uid) {
     return false;
   });
 }
-function isSupervisor(u){ return u&&(u.id==="mgr"||u.id==="sup"); }
+function isSupervisor(u){ return u&&(u.id==="mgr"||u.id==="sup"||u.id==="ali"); }
 
 function avEl(m, size=40) {
   if(m.photo) return `<div style="width:${size}px;height:${size}px;border-radius:50%;overflow:hidden;flex-shrink:0;background:${m.color}"><img src="${m.photo}" style="width:100%;height:100%;object-fit:cover;object-position:center top"></div>`;
